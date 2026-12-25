@@ -39,7 +39,7 @@ test('repository README presents the current public identity', () => {
         assert.ok(readme.includes('](https://dfacm.xyz' + route + ')'), 'missing public link: ' + route);
     }
     assert.doesNotMatch(readme, /\bswpuacm\.xyz\b/i, 'the retired domain must not be advertised');
-    assert.match(readme, /github\.com\/11suixing11\/dfacm-oj/);
+    assert.match(readme, /github\.com\/DFACM-Labs\/dfacm-oj/);
 });
 
 test('Caddy keeps both domains and their www entries', () => {
