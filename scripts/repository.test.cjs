@@ -35,8 +35,10 @@ test('repository README presents the current public identity', () => {
     const readme = read('README.md');
     assert.match(readme, /^# d&f算法网/m);
     assert.match(readme, /每个人都能在算法竞赛这条路上找到属于自己的 final/);
-    assert.match(readme, /https:\/\/dfacm\.website/);
-    assert.match(readme, /https:\/\/swpuacm\.xyz/);
+    for (const route of ['/', '/training', '/calendar', '/wellbeing']) {
+        assert.ok(readme.includes('](https://dfacm.xyz' + route + ')'), 'missing public link: ' + route);
+    }
+    assert.doesNotMatch(readme, /\bswpuacm\.xyz\b/i, 'the retired domain must not be advertised');
     assert.match(readme, /github\.com\/11suixing11\/dfacm-oj/);
 });
 

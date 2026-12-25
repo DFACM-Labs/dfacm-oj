@@ -7,6 +7,8 @@
 
 [开始训练](https://dfacm.xyz/training) · [查看赛事日历](https://dfacm.xyz/calendar) · [选手休息站](https://dfacm.xyz/wellbeing) · [AI 实践清单](docs/ai-practice.md)
 
+> 每个人都能在算法竞赛这条路上找到属于自己的 final。
+
 本站基于 HydroOJ。这个仓库收录了 [训练插件](plugin-dfacm-train/README.md)、[赛事日历](plugin-dfacm-calendar/README.md)、[积分商店](plugin-dfacm-shop/README.md)等定制功能，以及主题和部署脚本。线上站点会继续更新，仓库中的界面截图保留了各阶段的样子。
 
 想在自己的 OJ 上使用这些功能，可以先查[项目地图](docs/project-map.md)，再读[部署说明](#部署到-hydro)和[维护文档](docs/README.md)。
