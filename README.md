@@ -3,15 +3,13 @@
 [![CI](https://github.com/11suixing11/dfacm-oj/actions/workflows/ci.yml/badge.svg)](https://github.com/11suixing11/dfacm-oj/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-**算法训练与 AI 开发的实践社区。练算法，做 AI 项目。**
+**在 [d&f 算法网](https://dfacm.xyz/) 选一条训练路线，提交代码，再回到错题复盘。**
 
-围绕两条实践路径组织网站：算法侧按路线练习、提交评测与复盘；AI 侧围绕应用、Agent 和 Vibe Coding 完成小作品。两条路径共用赛事日历、账号和交流社区。算法竞赛的品牌寄语仍是：每个人都能在算法竞赛这条路上找到属于自己的 final。
+[开始训练](https://dfacm.xyz/training) · [查看赛事日历](https://dfacm.xyz/calendar) · [选手休息站](https://dfacm.xyz/wellbeing) · [AI 实践清单](docs/ai-practice.md)
 
-**[访问平台](https://dfacm.website) · [算法训练](https://dfacm.website/training) · [AI 实践清单](docs/ai-practice.md) · [赛事日历](https://dfacm.website/calendar)**
+本站基于 HydroOJ。这个仓库收录了 [训练插件](plugin-dfacm-train/README.md)、[赛事日历](plugin-dfacm-calendar/README.md)、[积分商店](plugin-dfacm-shop/README.md)等定制功能，以及主题和部署脚本。线上站点会继续更新，仓库中的界面截图保留了各阶段的样子。
 
-主域名为 [dfacm.website](https://dfacm.website)，[swpuacm.xyz](https://swpuacm.xyz) 保留为兼容入口。
-
-网站定位与入口规则见 [产品定位](docs/product.md)，代码职责和独立仓库关系见 [项目地图](docs/project-map.md)。维护时从 [文档索引](docs/README.md) 开始。
+想在自己的 OJ 上使用这些功能，可以先查[项目地图](docs/project-map.md)，再读[部署说明](#部署到-hydro)和[维护文档](docs/README.md)。
 
 ## 两条实践路径
 
@@ -21,7 +19,7 @@
 | AI 开发 | 选任务 → 做作品 → 验证 → 分享 → 参加黑客松 | 首页 `#ai` 的三个实践任务；[AI 实践清单](docs/ai-practice.md)；作品在自己的开发环境中完成，站内提供赛事和交流入口 |
 | 共同资源 | 找比赛、订阅赛程、交流经验 | `/calendar`、`/discuss`；[赛事日历](plugin-dfacm-calendar/README.md) |
 
-AI 开发优先覆盖 AI 应用、Agent 与 Vibe Coding。模型训练和数据科学比赛继续由日历收录，作为扩展方向。项目托管、AI 开发沙箱、作品提交与专用进度系统仍待建设。
+AI 开发优先覆盖 AI 应用、Agent 与 Vibe Coding。模型训练和数据科学比赛继续由日历收录，作为扩展方向。开发范围见[产品定位](docs/product.md)。
 
 ## 支持实践的工具
 
@@ -32,17 +30,17 @@ AI 开发优先覆盖 AI 应用、Agent 与 Vibe Coding。模型训练和数据�
 | 积分与徽章 | 算法首次 AC 积分、徽章和称号 | [积分商店](plugin-dfacm-shop/README.md) |
 | 社区播报 | QQ 的 AC、榜单、赛程和账号绑定 | [QQ 播报](plugin-dfacm-broadcast/README.md) |
 
-题目助手由用户在 [账户设置 → AI 设置](https://dfacm.website/home/settings/account#ai) 配置个人供应商与 Key，再在题目页主动生成。它支持算法训练；AI 开发实践是独立的产品方向。
+题目助手由用户在 [账户设置 → AI 设置](https://dfacm.xyz/home/settings/account#ai) 配置个人供应商与 Key，再在题目页主动生成。它支持算法训练；AI 开发实践是独立的产品方向。
 
 管理员工具另见 [运维插件](plugin-dfacm-ops/README.md) 与 [提交线索审核](plugin-dfacm-ai-watch/README.md)。审核分用于人工复核排序，不表示 AI 使用概率。它们属于后台维护，首页不作为实践方向推广。
 
 首页和 OJ 页面支持浅色、深色主题；首页、认证页和题目助手适配手机使用。
 
-## 当前进度
+## 早期上线记录
 
 - 算法平台、统一日历及题目助手已有部署记录；验证范围见 [发布记录索引](docs/README.md#发布与验收记录)。
 - 双主线首页和三个 AI 实践任务已于 2026-11-01 上线，部署范围与验证结果见 [本次整理记录](docs/project-organization-2026-11-01.md#服务器发布与验收)。
-- 下一阶段优先建设 AI 项目目录、作品分享和轻量实践进度，详细顺序见 [产品建设安排](docs/product.md#建设顺序)。
+- 当时的 AI 项目目录、作品分享和轻量实践进度规划见 [产品建设安排](docs/product.md#建设顺序)。
 
 ## 界面记录
 
