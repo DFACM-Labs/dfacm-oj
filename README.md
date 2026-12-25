@@ -1,6 +1,6 @@
 # d&f算法网
 
-[![CI](https://github.com/11suixing11/dfacm-oj/actions/workflows/ci.yml/badge.svg)](https://github.com/11suixing11/dfacm-oj/actions/workflows/ci.yml)
+[![CI](https://github.com/DFACM-Labs/dfacm-oj/actions/workflows/ci.yml/badge.svg)](https://github.com/DFACM-Labs/dfacm-oj/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **在 [d&f 算法网](https://dfacm.xyz/) 选一条训练路线，提交代码，再回到错题复盘。**
@@ -68,7 +68,7 @@ AI 开发优先覆盖 AI 应用、Agent 与 Vibe Coding。模型训练和数据�
 建议使用 **Node.js 22 或更新版本**。先检出仓库，按锁文件安装训练预览依赖，再启动：
 
 ```bash
-git clone https://github.com/11suixing11/dfacm-oj.git
+git clone https://github.com/DFACM-Labs/dfacm-oj.git
 cd dfacm-oj
 cd plugin-dfacm-train
 npm ci --no-audit --no-fund

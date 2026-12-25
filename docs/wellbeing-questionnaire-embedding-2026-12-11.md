@@ -18,7 +18,7 @@ Hydro PID `209446` → `236430`；评测、sandbox 和 Caddy 保持在线且 PID
 
 十项服务内页面检查通过。独立审计核对全部 246 个目标的哈希与权限、源码包 1624 个清单文件及插件/模板与包内源码一致；全部 232 个 JS/CSS 路由返回 200 且响应哈希正确。初次高频逐资源探测出现 403，改为间隔请求后全部通过，没有修改生产限流配置。公网源码下载也与两份生产副本及回执一致：18,058,016 字节，SHA-256 `3c7971683ec9f8da5c39f4094a3756c3910b344a016bfaeb8625dad9c195787c`。
 
-公开源码包补入休息站完整维护源码、问卷定义、锁文件和构建脚本。生产源仓库现为 [dfacm-wellbeing](https://github.com/11suixing11/dfacm-wellbeing)，由原 `know-yourself` 改名并保留历史；本仓库保存 addon 构建副本及四份站点模板的发布快照，完整站点层的其他本地维护基线未并入本批 Git 变更。不要以本批快照代替全新主站的完整安装材料。
+公开源码包补入休息站完整维护源码、问卷定义、锁文件和构建脚本。生产源仓库现为 [dfacm-wellbeing](https://github.com/DFACM-Labs/dfacm-wellbeing)，由原 `know-yourself` 改名并保留历史；本仓库保存 addon 构建副本及四份站点模板的发布快照，完整站点层的其他本地维护基线未并入本批 Git 变更。不要以本批快照代替全新主站的完整安装材料。
 
 私有验收、前置差异、清单、备份回执与浏览器截图位于 `qa/wellbeing-embedding-2026-12-11/`。生产登录态、认证后编辑器、真实提交和原生 PJAX 全链路仍未验收。恢复时持有相同 `activation.lock`，核对 inventory、receipt 及现有哈希，只恢复本批模板、完整插件与两个源码包，再重启 Hydro；如有后续发布先合并，避免覆盖其他维护。
 
@@ -38,7 +38,7 @@ Git 对 `plugin-dfacm-wellbeing/` 的构建副本关闭文本换行转换，避�
 
 页面脚本错误、站内失败请求和网络写请求为 0。题目页第三方头像 `cn.gravatar.com` 出现三次 DNS 解析失败，切页还取消了未结束的背景图请求；这些外部和导航情况保留在原始报告。最终汇总为 `qa/wellbeing-embedding-2026-12-11/production-browser-final.json`。登录态、认证编辑器、真实提交和完整原生 PJAX 流程仍不在本次验收范围。
 
-源仓库 `26def94` 已同步且 [CI 全部通过](https://github.com/11suixing11/dfacm-wellbeing/actions/runs/48736113140)，主仓库发布副本 `73e1230` 也已同步；Git 索引中 239 个 manifest 文件的原始字节全部匹配。主仓库 [CI](https://github.com/11suixing11/dfacm-oj/actions/runs/48736357882) 的仓库、采集器和密钥检查通过，日历已有测试 `a broken data file falls back to the last good copy and flags itself` 仍因读取 `undefined.id` 失败，改动前批次同样失败；本次没有改动或发布日历代码。
+源仓库 `26def94` 已同步且 [CI 全部通过](https://github.com/DFACM-Labs/dfacm-wellbeing/actions/runs/48736113140)，主仓库发布副本 `73e1230` 也已同步；Git 索引中 239 个 manifest 文件的原始字节全部匹配。主仓库 [CI](https://github.com/DFACM-Labs/dfacm-oj/actions/runs/48736357882) 的仓库、采集器和密钥检查通过，日历已有测试 `a broken data file falls back to the last good copy and flags itself` 仍因读取 `undefined.id` 失败，改动前批次同样失败；本次没有改动或发布日历代码。
 
 ## 只保留 16 份问卷
 
