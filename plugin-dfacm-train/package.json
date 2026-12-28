@@ -13,5 +13,10 @@
   "scripts": {
     "test": "node --test tests/*.test.cjs",
     "check:build": "node scripts/check-build.cjs"
+  },
+  "overrides": {
+    "linkedom": {
+      "htmlparser2": "11.0.0"
+    }
   }
 }
