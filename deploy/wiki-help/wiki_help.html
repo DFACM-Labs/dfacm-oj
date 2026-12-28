@@ -350,7 +350,7 @@
   </div>
   <div class="section__body typo">
     <ul>
-      <li><b>部署铁律</b>：仓库（github.com/11suixing11/dfacm-oj）跑 <code>deploy/deploy.sh</code>（同步→SHA 对账→唯一一次 pm2 restart→就绪探测→26 项冒烟）；<b>先传完全部文件再 restart</b>；restart 后等 <b>≥75 秒</b>再验收（30 秒内可能仍打到旧进程）。</li>
+      <li><b>部署铁律</b>：仓库（github.com/DFACM-Labs/dfacm-oj）跑 <code>deploy/deploy.sh</code>（同步→SHA 对账→唯一一次 pm2 restart→就绪探测→26 项冒烟）；<b>先传完全部文件再 restart</b>；restart 后等 <b>≥75 秒</b>再验收（30 秒内可能仍打到旧进程）。</li>
       <li>冒烟：<code>deploy/smoke.sh</code>；体检：<code>deploy/check-deployment.sh</code>；主题重放：<code>deploy/install-theme.sh</code>（剥旧 overlay 再追加）。</li>
       <li>上游补丁清单（升级会丢，重放即可）：排名模板补丁、rating floor、KaTeX 长度限制、训练 locale「未解锁」、theme 品牌层——全部在 repo deploy/ 有脚本。</li>
       <li><b>备份双轨</b>：服务器每日 03:17（/root/backups，zip 保留 7 份；变更前 JSON 快照不自动清）；本机每日 09:07 拉取（Desktop\oj备份，14 天轮转+永久归档）。恢复演练：zip 内含 Mongo dump + 测试数据文件。</li>

@@ -44,9 +44,9 @@ flowchart TD
 
 | 仓库 | 维护对象 | 同步方式 |
 | --- | --- | --- |
-| [dfacm-oj](https://github.com/11suixing11/dfacm-oj) | 站点集成、首页、主题、插件组合和生产部署说明 | 站点改动在本仓库检查与发布 |
-| [dfacm-calendar](https://github.com/11suixing11/dfacm-calendar) | 通用日历与采集组件、公开安装包 | 通用修复对照站点目录同步，经两边测试后发布 |
-| [hydro-ai-watch](https://github.com/11suixing11/hydro-ai-watch) | 通用审核插件与公开安装包 | 通用修复对照站点插件同步；生产验收留在私有 QA |
+| [dfacm-oj](https://github.com/DFACM-Labs/dfacm-oj) | 站点集成、首页、主题、插件组合和生产部署说明 | 站点改动在本仓库检查与发布 |
+| [dfacm-calendar](https://github.com/DFACM-Labs/dfacm-calendar) | 通用日历与采集组件、公开安装包 | 通用修复对照站点目录同步，经两边测试后发布 |
+| [hydro-ai-watch](https://github.com/DFACM-Labs/hydro-ai-watch) | 通用审核插件与公开安装包 | 通用修复对照站点插件同步；生产验收留在私有 QA |
 
 它们目前是普通目录中的独立仓库，副本不会自动同步。站点专用部署和私有证据留在主仓库对应文档或忽略目录；通用源码与安装说明进入公开组件仓库。同步前先看双方 Git 状态，对照有变化的文件，运行该模块已有检查，再记录版本与来源提交。
 

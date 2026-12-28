@@ -9,7 +9,7 @@ Hydro OJ 的提交线索审核插件。后台读取提交，分析站内 AI 输�
 需要 Node.js 22.13 或更新版本，无需安装依赖或连接数据库：
 
 ```bash
-git clone https://github.com/11suixing11/hydro-ai-watch.git
+git clone https://github.com/DFACM-Labs/hydro-ai-watch.git
 cd hydro-ai-watch
 node preview.cjs
 ```

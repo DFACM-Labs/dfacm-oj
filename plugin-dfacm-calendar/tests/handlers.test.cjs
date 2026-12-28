@@ -143,7 +143,9 @@ test('the data feed serves raw ISO events without internal fields', async () => 
     }
 });
 
-test('a broken data file falls back to the last good copy and flags itself', async () => {
+test('a broken data file falls back to the last good copy and flags itself', async (t) => {
+    // Keep the fixture upcoming on both reads, regardless of when CI runs.
+    t.mock.timers.enable({ apis: ['Date'], now: Date.parse('2026-11-19T12:00:00+08:00') });
     const dir = fs.mkdtempSync(path.join(fs.realpathSync(fixtureParent), '.calendar-test-'));
     const file = path.join(dir, 'calendar.json');
     fs.writeFileSync(file, JSON.stringify({

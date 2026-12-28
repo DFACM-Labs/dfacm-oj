@@ -21,7 +21,7 @@ npm run preview:hydro
 
 `returnTo` 接受站内题目、训练、工作台、错题、评测和 AI 实践路径，并保留域前缀、查询参数与锚点；外站或不支持的路径回退到训练目录。没有显式参数时可使用同源来源页，不保存访问历史。主站 `plugin-dfacm-site-ui/templates/dfacm/wellbeing_entry.html` 提供共享入口，在训练目录、路线详情和日常题目侧栏使用；比赛题面不增加该入口。启用 JavaScript 时带上当前章节和筛选，无 JavaScript 时保留模板生成的返回路径。
 
-在 [dfacm-wellbeing 源仓库](https://github.com/11suixing11/dfacm-wellbeing) 运行 `npm run preview:site`，打开 `http://127.0.0.1:3335/wellbeing`，可查看直接使用主站模板的本地嵌入效果。它是本地 fixture，未运行 Hydro 后端；生产状态及验收见源仓库 `docs/site-integration-2026-12-11.md`。独立 Next.js 预览继续使用 3333 端口。
+在 [dfacm-wellbeing 源仓库](https://github.com/DFACM-Labs/dfacm-wellbeing) 运行 `npm run preview:site`，打开 `http://127.0.0.1:3335/wellbeing`，可查看直接使用主站模板的本地嵌入效果。它是本地 fixture，未运行 Hydro 后端；生产状态及验收见源仓库 `docs/site-integration-2026-12-11.md`。独立 Next.js 预览继续使用 3333 端口。
 
 ## 数据
 

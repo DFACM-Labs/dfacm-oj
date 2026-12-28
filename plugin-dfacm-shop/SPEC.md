@@ -4,7 +4,7 @@
 
 ## 1. 背景与目标
 
-SWPU OJ（Hydro v5.0.7，线上 https://swpuacm.xyz，本仓库是站点定制层开源仓库 github.com/11suixing11/dfacm-oj）已有徽章功能（第三方插件 badge-for-hydrooj，装在服务器，仓库里没有它的源码）。产品决策已定：把徽章做成**积分兑换机制**。
+SWPU OJ（Hydro v5.0.7，线上 https://swpuacm.xyz，本仓库是站点定制层开源仓库 github.com/DFACM-Labs/dfacm-oj）已有徽章功能（第三方插件 badge-for-hydrooj，装在服务器，仓库里没有它的源码）。产品决策已定：把徽章做成**积分兑换机制**。
 
 要实现的 `plugin-dfacm-shop`（仓库第 4 个自研插件，前三个：plugin-dfacm-regcode / plugin-dfacm-train / plugin-dfacm-ops）：
 
