@@ -13,5 +13,10 @@
   },
   "scripts": {
     "test": "tsx --test logic.test.ts codes.test.ts config.test.ts && node --test handlers.test.cjs frontend.test.cjs"
+  },
+  "overrides": {
+    "linkedom": {
+      "htmlparser2": "11.0.0"
+    }
   }
 }
