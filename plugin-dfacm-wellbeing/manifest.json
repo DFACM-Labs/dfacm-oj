@@ -1,0 +1,315 @@
+{
+  "name": "dfacm-wellbeing",
+  "files": [
+    {
+      "file": "LICENSE",
+      "bytes": 1089,
+      "sha256": "ce41e395a33dc0145792601d57a58c5d32e2a392ccb81b9f07dd9bc03bb3de9d"
+    },
+    {
+      "file": "README.md",
+      "bytes": 3433,
+      "sha256": "802c54b640bc6b782743312059562a8ba5b3448e9787df1d1494e413a5e27bdc"
+    },
+    {
+      "file": "index.js",
+      "bytes": 1765,
+      "sha256": "8630dcaa27e55481074d8f6e09998f37d05482a3c813aeb83c7fb0751bdf7e9a"
+    },
+    {
+      "file": "package.json",
+      "bytes": 204,
+      "sha256": "fe866f3b0cc68b19f9f60ea982dcd5f147993b44eda6a2c6e201590886117fe4"
+    },
+    {
+      "file": "public/animal-personality-AG6IO2P2.js",
+      "bytes": 4496,
+      "sha256": "dc84d31348b349884333546453902954ded08f64d4508e48cdd54e00146cb369"
+    },
+    {
+      "file": "public/animal-personality-DPIGILAL.js",
+      "bytes": 85,
+      "sha256": "9eed897495a66b72252d4fe164af27026ca2a83f5f1fa88ae2bb203df70b71d3"
+    },
+    {
+      "file": "public/attachment-style-QPJ6IURD.js",
+      "bytes": 85,
+      "sha256": "02eca541a18f59f3c022d228d03e845429bff620a71dbdf61de7f05042d8a24b"
+    },
+    {
+      "file": "public/attachment-style-VWCOJBEV.js",
+      "bytes": 10945,
+      "sha256": "1fb642e1fa3bc9a46a3ff8a048f5291f8c0b89857d7fe1976150559496976efd"
+    },
+    {
+      "file": "public/big-five-DDBEJUFA.js",
+      "bytes": 85,
+      "sha256": "7dd3ff3b6a0f4112629320883fb96c92b0654e52cb1312cd38573e3510e280e0"
+    },
+    {
+      "file": "public/big-five-IZXSDSEE.js",
+      "bytes": 4914,
+      "sha256": "6d102aa50c14d9a343cdceb0948fb2ae3ac0c5191362a9c98aa1b5a981d3b488"
+    },
+    {
+      "file": "public/boundaries-KACVT5XS.js",
+      "bytes": 85,
+      "sha256": "85fcff4a735a4a706a2831fca18809a3b4f7e4eabc12cdb0ac9dc5fd0c8eb2bd"
+    },
+    {
+      "file": "public/boundaries-KZFX5ZH3.js",
+      "bytes": 4764,
+      "sha256": "8ba16d247e926cdbe408e1c42ca5cdeb1b6994a955904ec2759bb5b20a8590b0"
+    },
+    {
+      "file": "public/career-values-FEASKFE5.js",
+      "bytes": 85,
+      "sha256": "c494d2baa0cfa6b7d676597380e33260dae2a9eedab86f27afaff29f99fe19fd"
+    },
+    {
+      "file": "public/career-values-GRBYBGQG.js",
+      "bytes": 4379,
+      "sha256": "d936992b8bf5b95f8121f00408946f8f0dbf39db248128390c99a42a292a9d69"
+    },
+    {
+      "file": "public/chunk-3ICFYFE4.js",
+      "bytes": 16137,
+      "sha256": "53f09850e29981bb2d08281745effc4e800f1b3e9a8d7c53fae1b3820f5f68e5"
+    },
+    {
+      "file": "public/chunk-3ICFYFE4.js.LEGAL.txt",
+      "bytes": 2563,
+      "sha256": "d0425281ea99af1332bad2e24fc4b72c9d0cac29cf7d91cf08fa0558bdfd410f"
+    },
+    {
+      "file": "public/chunk-55PVMBLR.js",
+      "bytes": 188716,
+      "sha256": "84dc46d6d70b0424248a27586b481c27d27ffefb925457733220de4ad3777ea5"
+    },
+    {
+      "file": "public/chunk-B2POWUWX.js",
+      "bytes": 10245,
+      "sha256": "11f91ae592cf2395de82559a9ab6fe5108148ec88f4aabccedf51ead14a0a6ca"
+    },
+    {
+      "file": "public/chunk-BAQSOIEV.js",
+      "bytes": 19523,
+      "sha256": "cd4e5380fc453062b47270e9ed275a6ad33cfc441930270416262aadcd3aff16"
+    },
+    {
+      "file": "public/chunk-E3245CB6.js",
+      "bytes": 14698,
+      "sha256": "f44b4ea117035be89c49777170b8de93789f43fadd27aed392cc9a14da33290a"
+    },
+    {
+      "file": "public/chunk-EK7ODJWE.js",
+      "bytes": 544,
+      "sha256": "06b1bf39b7cee1b3c77db45b5dcd007b5b5af2cc32b2a9638637ba7a9006436c"
+    },
+    {
+      "file": "public/chunk-JS4DVA73.js",
+      "bytes": 17385,
+      "sha256": "b1dec27629f8b1301c33d0866a642fd8ff698c56eeada37c3623a4b594b279d5"
+    },
+    {
+      "file": "public/chunk-MEKAPVBH.js",
+      "bytes": 13672,
+      "sha256": "f7722f69a25ba789dc4568921c9933a542b33c5c9902a36977ca8af5e43d9efe"
+    },
+    {
+      "file": "public/chunk-MJCIJN7C.js",
+      "bytes": 1673,
+      "sha256": "32eac3338c828d6c52eb8d2f504eefc332b4e367c6156e632833f9ceda6ac911"
+    },
+    {
+      "file": "public/chunk-OI73OSOG.js",
+      "bytes": 8445,
+      "sha256": "be2e4e4512153cbecf262f4197ba8e32e61e03726f087db0daa82fb27818303e"
+    },
+    {
+      "file": "public/chunk-QFJ7M4QA.js",
+      "bytes": 7817,
+      "sha256": "e7d944d350e5c09cb43179c37c069c9079114e873344f6e1c3e4e93b8ea28a65"
+    },
+    {
+      "file": "public/chunk-R44MHFLB.js",
+      "bytes": 5757,
+      "sha256": "4e23d4b702423c98f3f21c7e0a4de0a9c5cafa19933cfae64e58f7379a8d9f85"
+    },
+    {
+      "file": "public/chunk-R4E7LTQ7.js",
+      "bytes": 14420,
+      "sha256": "34e3b3d6aaf5b5b3444cd6c1d8da17138c73875026aa671741051e6c1c1c7cd7"
+    },
+    {
+      "file": "public/chunk-SDDWPPXD.js",
+      "bytes": 11095,
+      "sha256": "005652cae93c14df5b3684ae52c17bd25ecf782e3d7941ddccfd9693ae27b11e"
+    },
+    {
+      "file": "public/chunk-T2SVM6TU.js",
+      "bytes": 11791,
+      "sha256": "f8be38c1ca5fc8f8739f530c4fed54df85a825ddc1c2cfeff1f7e3681cddce7a"
+    },
+    {
+      "file": "public/chunk-T7ATLRWH.js",
+      "bytes": 8291,
+      "sha256": "7c339074965ea8f027ffd2dde1ee5523fe059df01fd295df6e3144daa6cdb4f5"
+    },
+    {
+      "file": "public/chunk-VBP7N3EI.js",
+      "bytes": 8288,
+      "sha256": "f5fcb8342936ebacb1a564fee66dbed19ceac25912aa2afb0e039ca4c73e0440"
+    },
+    {
+      "file": "public/chunk-VSIDLJZX.js",
+      "bytes": 5583,
+      "sha256": "a81d4f5523beb382a2cafab2d240c7a4e574493667d0b4dbe73b04ed462fca92"
+    },
+    {
+      "file": "public/chunk-WN5ULWK3.js",
+      "bytes": 12169,
+      "sha256": "4e26b0e742cbed98bed30fef84dfcd08297772d93eaa72786cf8d2f60c912191"
+    },
+    {
+      "file": "public/chunk-ZDTDWCDT.js",
+      "bytes": 27946,
+      "sha256": "4f0ce5ee519f49dbe9039314204c02889b877fd28d69d5667d60fbe302435d74"
+    },
+    {
+      "file": "public/communication-style-UJSI423F.js",
+      "bytes": 85,
+      "sha256": "e23867545dd02897e1174df92990925284c7b09b145fc269649bd3cfd9da3f74"
+    },
+    {
+      "file": "public/communication-style-YUMWBEGG.js",
+      "bytes": 7137,
+      "sha256": "f7cf95f445d905093636b199fce928009b9b662859ab433752a7214d2a8aa742"
+    },
+    {
+      "file": "public/conflict-resolution-IOTTW4BX.js",
+      "bytes": 3685,
+      "sha256": "42d8d5f316fd92f998c8f05b7fc24f9098f7b1356e76041cec221ab9f383002f"
+    },
+    {
+      "file": "public/conflict-resolution-YRLAIHSW.js",
+      "bytes": 85,
+      "sha256": "6cfc88b4285977b9506d834dfe21ccc5d7b24b1c89b395b30f0b72e424291898"
+    },
+    {
+      "file": "public/emotion-regulation-IXDWRYIE.js",
+      "bytes": 85,
+      "sha256": "af5132f69d6d45579cda2bee8bc6da4b75a3c4d6a8956e6790a24b69181af549"
+    },
+    {
+      "file": "public/emotion-regulation-NFM3DNSS.js",
+      "bytes": 4062,
+      "sha256": "83582c45659069692e4988c42b25b6eb1eeb887b8c6bcb5b130d3f23ff4db04f"
+    },
+    {
+      "file": "public/emotional-resilience-2HHX2O4N.js",
+      "bytes": 3198,
+      "sha256": "5338e44ac54b2cf7d86647f82d7e0705beb001177a6d9261e36d19635eafbb70"
+    },
+    {
+      "file": "public/emotional-resilience-JTZNAOZ2.js",
+      "bytes": 85,
+      "sha256": "623592d9f1e390c98fc6e85ee1b1245f9412abf68c0bb66926d3311186cd9a4c"
+    },
+    {
+      "file": "public/life-satisfaction-ABBWMCBY.js",
+      "bytes": 2569,
+      "sha256": "1a1fb3a3e135dcd72823d1672feeb2c76063ff16a99dd9fdc45c963dae762733"
+    },
+    {
+      "file": "public/life-satisfaction-H7SWBY7N.js",
+      "bytes": 85,
+      "sha256": "8ce7458ef88636382079297c9650974f1d3be4b67da322e15f025ff2175213b9"
+    },
+    {
+      "file": "public/lifestyle-alignment-64KTPCAW.js",
+      "bytes": 85,
+      "sha256": "3c03af4c74628b325907fc5a7d7a5fd3f72a34d5e30a1877d921dc43d97cf05d"
+    },
+    {
+      "file": "public/lifestyle-alignment-CNSHDLWQ.js",
+      "bytes": 4181,
+      "sha256": "8558e96e23dc3c335bea8311f596c1f75e05f26cb94f294499effb4993475a70"
+    },
+    {
+      "file": "public/mbti-25SDZZZU.js",
+      "bytes": 85,
+      "sha256": "c295965b6f5c1167e2b7772a009c6661d2d520640973557387bcd7befa9e99a9"
+    },
+    {
+      "file": "public/mbti-GRTTEBWG.js",
+      "bytes": 3296,
+      "sha256": "cee1ff66efac3bec59871e7a27b78a462f78d7a5195cab4484d0d0bc1028cd4c"
+    },
+    {
+      "file": "public/personality-archetype-P6VPZDFS.js",
+      "bytes": 12068,
+      "sha256": "0be9a88e2673511cd6aa8aec5ee4227074fb2b5490365d720e45ed027395eec6"
+    },
+    {
+      "file": "public/personality-archetype-TMBYUNVQ.js",
+      "bytes": 85,
+      "sha256": "4a4ed76bb1829889ef5733babcef4df30f1c32113bbbd4f54d08c80fec6be26b"
+    },
+    {
+      "file": "public/questionnaire-room-EITTEIZT.js",
+      "bytes": 48625,
+      "sha256": "f153ebadfbc3d55025bc60a289381232c43232761f933424a6110ff7517317b5"
+    },
+    {
+      "file": "public/self-compassion-EONMERZ7.js",
+      "bytes": 85,
+      "sha256": "88c5aad41fcd944529542bb182e071d18bcfa3e2ebdad919de994e3f495cb548"
+    },
+    {
+      "file": "public/self-compassion-YGL5Z4UN.js",
+      "bytes": 3497,
+      "sha256": "2e9138de137cb74aad0b2a3a28efbf4dbf79fed325acb2e491a14b2b4ea75c32"
+    },
+    {
+      "file": "public/station.css",
+      "bytes": 38514,
+      "sha256": "7d5cab48b6fa78796fe212aab6c2f134c0a85e92401a678dd4d0264088d738d6"
+    },
+    {
+      "file": "public/station.js",
+      "bytes": 267237,
+      "sha256": "b0a6b844440cb4488d54ec259311439eefc5e2d6096dafc271a7c5685029b39c"
+    },
+    {
+      "file": "public/station.js.LEGAL.txt",
+      "bytes": 934,
+      "sha256": "b0f578720c3cda257868108d7295bb78a4535609648dccc4116da960f61520a8"
+    },
+    {
+      "file": "public/stress-resilience-NOHNHT4D.js",
+      "bytes": 4214,
+      "sha256": "41c9878334743efe672772bcc9a52d535a1e47b65b409dedcf891d0ba3ea2698"
+    },
+    {
+      "file": "public/stress-resilience-XL6IG7AS.js",
+      "bytes": 85,
+      "sha256": "fdadfb2d015e356394fabf0d24612b184519b12b201fc20fd36d5bbe836bdde3"
+    },
+    {
+      "file": "public/work-style-BMY424CG.js",
+      "bytes": 4326,
+      "sha256": "9527429cbf6c7ae5e99c64161c73330a58efbea7b10fc2bc11a3e61ca9d44126"
+    },
+    {
+      "file": "public/work-style-HEPWBZSS.js",
+      "bytes": 85,
+      "sha256": "d2d48bb6eed4cdd9c39e29f13b21218a76348702dbe568639ce755097e193005"
+    },
+    {
+      "file": "templates/dfacm_wellbeing.html",
+      "bytes": 657,
+      "sha256": "74db9178f6b14343c7c3911ea081f93f2694c261b9d472180afa30d2c4b52f9a"
+    }
+  ]
+}
